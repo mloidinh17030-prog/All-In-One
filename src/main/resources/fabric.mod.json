@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanbright",
+  "version": "${version}",
+  "name": "CleanBright",
+  "description": "Lightweight client-side Fullbright. Press G to toggle.",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.cleanbright.CleanBrightClient"]
+  },
+  "mixins": [
+    {
+      "config": "cleanbright.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
